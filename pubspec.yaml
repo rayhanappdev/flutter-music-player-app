@@ -1,0 +1,28 @@
+name: flutter_music_player_app
+description: "ShurBD — a beautiful Flutter music player with streaming demo tracks, queue, shuffle/repeat, playlists, favourites, search and sleep timer. By Md Rabbi Rayhan."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.6
+  path_provider: ^2.1.7
+  intl: ^0.20.3
+  # Audio engine: video_player's platform players (ExoPlayer on Android,
+  # AVPlayer on iOS) stream MP3 audio URLs natively, so ShurBD uses it as
+  # its playback engine. See README "Playback engine" for the honest note.
+  video_player: ^2.14.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
